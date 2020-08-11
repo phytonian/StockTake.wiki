@@ -1,7 +1,8 @@
-# Welcome to the StockTake wiki!# 
+# Welcome to the StockTake wiki!
 
 ### Simple GUI interface _for small retail format_ using excel for their inventory.
 ###This python app can be used for taking physical stocktake with electronic scanner.
+
 ![Stocktake GUI](D:\Projects\StockScanSample\StandAlone Stocktake\FormStockTake.png)
 
 Requirements :
