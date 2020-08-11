@@ -3,7 +3,7 @@
 ### Simple GUI interface _for small retail format_ using excel for their inventory.
 This python app can be used for taking physical stocktake with electronic scanner.
 
-![Stocktake GUI](D:\Projects\StockScanSample\StandAlone Stocktake\FormStockTake.png)
+![StockTake GUI](https://user-images.githubusercontent.com/12186712/89935069-2de86500-dc2f-11ea-978b-0f8487d447bc.png)
 
 Requirements :
 * Python 3.6 and above
